@@ -1,0 +1,12 @@
+*.key
+*.p12
+*.jks
+*.pass
+*.apk
+*.idsig
+*.pyc
+__pycache__/
+.DS_Store
+build/
+dist/
+.env*

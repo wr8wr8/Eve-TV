@@ -1,0 +1,7 @@
+[Unit]
+Description=EVE TV signed release check
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 %h/.local/opt/eve/update.py
+UMask=0077
+NoNewPrivileges=yes

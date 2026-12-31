@@ -1,0 +1,14 @@
+[Unit]
+Description=EVE TV
+Wants=eve-bluetooth.service
+After=graphical-session.target
+PartOf=graphical-session.target
+[Service]
+WorkingDirectory=%h/.local/opt/eve
+Environment=LC_ALL=C.UTF-8
+Environment=QT_QPA_PLATFORM=xcb
+ExecStart=%h/.local/opt/eve/launch
+ExecStopPost=%h/.local/opt/eve/panels restore
+Restart=on-failure
+RestartSec=5
+UMask=0077

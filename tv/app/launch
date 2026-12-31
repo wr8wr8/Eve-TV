@@ -1,0 +1,3 @@
+#!/bin/sh
+./panels watch &
+exec /usr/bin/python3 ui.py

@@ -1,0 +1,8 @@
+[Unit]
+Description=EVE Bluetooth remote
+PartOf=graphical-session.target
+After=graphical-session.target
+[Service]
+ExecStart=/usr/bin/python3 %h/.local/opt/eve/bt.py
+Restart=always
+RestartSec=3

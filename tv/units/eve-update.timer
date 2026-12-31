@@ -1,0 +1,8 @@
+[Unit]
+Description=EVE TV daily update
+[Timer]
+OnStartupSec=10min
+OnUnitActiveSec=24h
+RandomizedDelaySec=5min
+[Install]
+WantedBy=timers.target

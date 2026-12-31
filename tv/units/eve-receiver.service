@@ -1,0 +1,14 @@
+[Unit]
+Description=EVE paired remote receiver
+PartOf=graphical-session.target
+After=graphical-session.target
+Wants=eve-bluetooth.service
+[Service]
+WorkingDirectory=%h/.local/opt/eve
+ExecStart=/usr/bin/python3 -u %h/.local/opt/eve/eve.py 127.0.0.1 --service
+Environment=LC_ALL=C.UTF-8
+UMask=0077
+Restart=always
+RestartSec=2
+[Install]
+WantedBy=eve-tv.service
